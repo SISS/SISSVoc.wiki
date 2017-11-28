@@ -4,6 +4,7 @@ SISSVoc related resources:
 - SISSVoc search tool http://www.sissvoc.info/search.html
 - Vocab visualisation http://www.sissvoc.info/visualise
 - SISSVoc material on SEEGrid wiki https://confluence.csiro.au/display/seegrid/SISS+voc+3.0 
+- Django-skosxl CMS with viz and RDFstore/inferencing/SISSVoc support https://github.com/rob-metalinkage/django-skosxl
 
 Australian National Data Service related resources:
 - ANDS implementation for Linked Data API: https://documentation.ands.org.au/display/DOC/Linked+Data+API
