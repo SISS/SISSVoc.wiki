@@ -33,7 +33,7 @@ https://github.com/rob-metalinkage/geonode_ext_install, branch = elda-only
 * better UI (more SKOS centric, more options, as per skosplay perhaps.)
 * common API with RDA
 * OAS documentation to specify API
-* native python implementation of API 
+* native python implementation of API (so can construct richer and more specific views (shapes of graphs) using programmatic techniques more efficiently, and reduce number of moving parts to install)
 
 ### must-haves
 Ability for multiple SKOS concept schemes and other knowledge types to co-exist in a repository
