@@ -9,6 +9,7 @@ This page lists projects using SISSVoc and list of deployments.
 |  AODN |  See https://vocabs.ands.org.au/search/#!/?q=aodn  |   |  [AODN](https://portal.aodn.org.au/) |
 |  NEII |  See http://www.neii.gov.au/vocabulary  |   |  [NEII](http://www.neii.gov.au/contact-neii)  |
 |  Auscope NVCL|   http://services.auscope.org/sissvoc/nvcl-scalars/concept  |   |  [Auscope](http://www.auscope.org.au/contact/) |
+|  Auscope Commodity|   http://services.auscope.org/sissvoc/commodity-vocab/concept  |   |  [Auscope](http://www.auscope.org.au/contact/) |
 | ANDS RVA | See https://vocabs.ands.org.au/ | | [ANDS](https://vocabs.ands.org.au/vocabs/page/feedback)|
 
 
