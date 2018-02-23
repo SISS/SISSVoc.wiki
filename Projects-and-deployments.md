@@ -11,7 +11,6 @@ This page lists projects using SISSVoc and list of deployments.
 |  Auscope NVCL|   http://services.auscope.org/sissvoc/nvcl-scalars/concept  |   |  [Auscope](http://www.auscope.org.au/contact/) |
 |  Auscope Commodity|   http://services.auscope.org/sissvoc/commodity-vocab/concept  |   |  [Auscope](http://www.auscope.org.au/contact/) |
 | ANDS RVA | See https://vocabs.ands.org.au/ | | [ANDS](https://vocabs.ands.org.au/vocabs/page/feedback)|
-| Geoscience Australia | See http://ldweb.ga.gov.au/def/voc/ga/ 
-Some hosted at RVA, some at GA e.g. http://vocabs.ga.gov.au/ga/sissvoc/feature-of-interest-type/resource?uri=http://pid.geoscience.gov.au/def/voc/ga/featureofinteresttype | | |
+| Geoscience Australia | See http://ldweb.ga.gov.au/def/voc/ga/ Some hosted at RVA, some at GA e.g. http://vocabs.ga.gov.au/ga/sissvoc/feature-of-interest-type/resource?uri=http://pid.geoscience.gov.au/def/voc/ga/featureofinteresttype | | |
 
 
