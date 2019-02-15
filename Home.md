@@ -1,6 +1,5 @@
 SISSVoc related resources:
 - SISSVoc landing page (http://www.sissvoc.info/)
-- SISSVoc packaging/deployment repository (https://github.com/CSIRO-enviro-informatics/sissvoc-package)
 - SISSVoc search tool http://www.sissvoc.info/search.html
 - Vocab visualisation http://www.sissvoc.info/visualise
 - SISSVoc material on SEEGrid wiki https://confluence.csiro.au/display/seegrid/SISS+voc+3.0 
@@ -20,3 +19,6 @@ Geoscience Australia
 - CGI vocabs index page: http://resource.geosciml.org/def/voc/
 - GA vocabs index page: http://pid.geoscience.gov.au/def/voc/
 
+
+Deprecated
+- SISSVoc packaging/deployment repository (https://github.com/CSIRO-enviro-informatics/sissvoc-package)
