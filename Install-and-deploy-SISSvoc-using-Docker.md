@@ -82,3 +82,4 @@ services:
       - "./config/config.ttl:/fuseki/config.ttl"
     network_mode: "host"
 ```
+Ensure to point the SPARQL endpoint in your SISSvoc config to `http://localhost:3030/<rdf dataset name>/sparql` for this to work.
